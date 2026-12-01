@@ -1,25 +1,21 @@
-# C Language Calculator
+# C Programming
 
-This is my first C programming project.
+This repository contains my C programming practice programs.
 
-## About Project
+## About
+I am a BCA student learning C programming from basic to advanced level.
 
-A simple calculator made using C language. It performs basic mathematical operations.
-
-## Features
-
-- Addition (+)
-- Subtraction (-)
-- Multiplication (\*)
-- Division (/)
-- Switch statement
-- User input
+## Programs
+- Calculator
+- Even or Odd
+- Factorial
+- Fibonacci Series
+- Prime Number
 
 ## Language Used
-
 - C Programming
 
-## Created By
-
+## Author
 Sourav Yadav
-BCA Student
+
+Learning Every Day | Improving My Coding Skills 🚀
