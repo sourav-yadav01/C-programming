@@ -8,7 +8,7 @@ int main()
     dup = n;
     while (n > 0)
     {
-        r = r % 10;
+        r = n % 10;
         rev = rev * 10 + r;
         n = n / 10;
     }
