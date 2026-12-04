@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main(_)
+int main()
 {
     int y;
     printf("\n enter a number");
